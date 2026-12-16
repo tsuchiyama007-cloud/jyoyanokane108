@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Joya108",
+    "slug": "joya-108",
+    "version": "0.3.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1b1f45",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1b1f45"
+    },
+    "ios": {
+      "bundleIdentifier": "com.joya108.app",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.joya108.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#1b1f45",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro",
+      "name": "除夜の鐘108連打！",
+      "shortName": "108連打",
+      "themeColor": "#1b1f45",
+      "backgroundColor": "#1b1f45"
+    },
+    "plugins": [
+      "./plugins/withAndroidReleaseSigning",
+      [
+        "./plugins/withDisplayName",
+        {
+          "name": "108連打！"
+        }
+      ]
+    ]
+  }
+}

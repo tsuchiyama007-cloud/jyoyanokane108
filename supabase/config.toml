@@ -1,0 +1,9 @@
+# Supabase CLI の設定（ランキング用）。project_id は手元で使う名前で、本番のプロジェクトとは `supabase link` でつなぐ
+project_id = "joya-108"
+
+# 2つの関数は、アプリの公開キーで呼ばれる。中で独自に検証するので、JWT の確認はしない
+[functions.submit-score]
+verify_jwt = false
+
+[functions.delete-player]
+verify_jwt = false
